@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.mobius-box{
+    display: flex;
+    gap: 12px;
+    transform-style: preserve-3d;
+    transform: rotateX(45deg);
+
+}
+
+.mobius-node{
+    width: 24px;
+    height: 43px;
+    background: #111;
+    border: 2px solid #fff;
+    animation: mobiusMove 2s ease-in-out infinite;
+}
+
+.mn1{
+    animation-delay: 0s;
+}
+.mn2{
+    animation-delay: 0.2s;
+}
+.mn3{
+    animation-delay: 0.4s;
+}
+.mn4{
+    animation-delay: 0.6s;
+}
+
+@keyframes mobiusMove{
+    0%, 100%{
+        transform: translateZ(0px) rotateY(0deg);
+        background: #111;
+    }
+
+    50%{
+        transform: translateZ(0px) rotateY(180deg);
+        background: #666;
+    }
+}
